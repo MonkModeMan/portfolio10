@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Portfolio10",
+    "slug": "portfolio10",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#f7f4ef"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.example.portfolio10"
+    },
+    "ios": {
+      "bundleIdentifier": "com.example.portfolio10"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}

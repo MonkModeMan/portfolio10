@@ -1,0 +1,11 @@
+node_modules/
+.expo/
+.playwright-cli/
+output/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.expo-start.log
+.expo-start.err.log
+.DS_Store

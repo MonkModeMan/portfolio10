@@ -1,0 +1,31 @@
+<svg width="390" height="844" viewBox="0 0 390 844" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="390" height="844" rx="34" fill="#20201D"/>
+  <rect x="16" y="16" width="358" height="812" rx="26" fill="#F7F4EF"/>
+  <text x="36" y="76" fill="#49635A" font-family="Arial, sans-serif" font-size="13" font-weight="700">Portfolio10</text>
+  <text x="36" y="116" fill="#20201D" font-family="Arial, sans-serif" font-size="30" font-weight="800">スマホアプリ</text>
+  <text x="36" y="152" fill="#20201D" font-family="Arial, sans-serif" font-size="30" font-weight="800">学習ログ</text>
+  <text x="36" y="184" fill="#5F5A53" font-family="Arial, sans-serif" font-size="15">ExpoとReact Nativeで作る、</text>
+  <text x="36" y="207" fill="#5F5A53" font-family="Arial, sans-serif" font-size="15">最初のポートフォリオ用ミニアプリ。</text>
+  <rect x="36" y="236" width="318" height="142" rx="8" fill="white" stroke="#E3DDD4"/>
+  <text x="56" y="270" fill="#5F5A53" font-family="Arial, sans-serif" font-size="13" font-weight="700">進捗</text>
+  <text x="56" y="318" fill="#20201D" font-family="Arial, sans-serif" font-size="38" font-weight="800">25%</text>
+  <rect x="56" y="342" width="278" height="10" rx="5" fill="#EBE4DB"/>
+  <rect x="56" y="342" width="70" height="10" rx="5" fill="#D66A3F"/>
+  <text x="56" y="368" fill="#5F5A53" font-family="Arial, sans-serif" font-size="13">1 / 4 項目完了</text>
+  <text x="36" y="423" fill="#20201D" font-family="Arial, sans-serif" font-size="18" font-weight="800">学習チェックリスト</text>
+  <rect x="36" y="442" width="318" height="82" rx="8" fill="white" stroke="#95B8A3"/>
+  <rect x="52" y="469" width="28" height="28" rx="6" fill="#49635A"/>
+  <text x="59" y="490" fill="white" font-family="Arial, sans-serif" font-size="16" font-weight="800">✓</text>
+  <text x="94" y="478" fill="#20201D" font-family="Arial, sans-serif" font-size="16" font-weight="800">環境構築</text>
+  <text x="94" y="500" fill="#5F5A53" font-family="Arial, sans-serif" font-size="13">Node.js、Expo、Android端末で起動</text>
+  <rect x="36" y="536" width="318" height="82" rx="8" fill="white" stroke="#E3DDD4"/>
+  <rect x="52" y="563" width="28" height="28" rx="6" fill="white" stroke="#8A8178" stroke-width="2"/>
+  <text x="94" y="572" fill="#20201D" font-family="Arial, sans-serif" font-size="16" font-weight="800">画面作成</text>
+  <text x="94" y="594" fill="#5F5A53" font-family="Arial, sans-serif" font-size="13">View、Text、StyleSheetで見た目を作る</text>
+  <rect x="36" y="630" width="318" height="82" rx="8" fill="white" stroke="#E3DDD4"/>
+  <rect x="52" y="657" width="28" height="28" rx="6" fill="white" stroke="#8A8178" stroke-width="2"/>
+  <text x="94" y="666" fill="#20201D" font-family="Arial, sans-serif" font-size="16" font-weight="800">状態管理</text>
+  <text x="94" y="688" fill="#5F5A53" font-family="Arial, sans-serif" font-size="13">useStateで入力内容を画面に反映する</text>
+  <text x="36" y="757" fill="#20201D" font-family="Arial, sans-serif" font-size="18" font-weight="800">今日のメモ</text>
+  <rect x="36" y="776" width="318" height="36" rx="8" fill="white" stroke="#E3DDD4"/>
+</svg>
